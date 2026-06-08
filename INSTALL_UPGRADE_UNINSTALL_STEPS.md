@@ -1,12 +1,12 @@
 # DBAegis Community v1.0.0 Install, Upgrade, and Uninstall Steps
 
-Package directory: `community-v1.0.0`
+Package directory: `dbaegis-community-v1.0.0`
 
 ## Extract
 
 ```bash
-tar -xzf community-v1.0.0.tar.gz
-cd community-v1.0.0
+tar -xzf dbaegis-community-v1.0.0.tar.gz
+cd dbaegis-community-v1.0.0
 ```
 
 ## Fresh Install

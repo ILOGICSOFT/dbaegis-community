@@ -223,13 +223,13 @@ cd /tmp
 2. Extract the release package.
 
 ```bash
-tar xzf EDITION-vVERSION.tar.gz
+tar xzf dbaegis-EDITION-vVERSION.tar.gz
 ```
 
 3. Enter the extracted release directory.
 
 ```bash
-cd EDITION-vVERSION
+cd dbaegis-EDITION-vVERSION
 ```
 
 4. Run the installer.
@@ -544,13 +544,13 @@ cd /tmp
 2. Extract the new release package.
 
 ```bash
-tar xzf EDITION-vVERSION.tar.gz
+tar xzf dbaegis-EDITION-vVERSION.tar.gz
 ```
 
 3. Enter the extracted release directory.
 
 ```bash
-cd EDITION-vVERSION
+cd dbaegis-EDITION-vVERSION
 ```
 
 4. Back up the current config. On default installs, this file is owned by the DBAegis service user.
@@ -728,8 +728,8 @@ Upgrade to a higher edition:
 
 ```bash
 cd /tmp
-tar xzf enterprise-vVERSION.tar.gz
-cd enterprise-vVERSION
+tar xzf dbaegis-enterprise-vVERSION.tar.gz
+cd dbaegis-enterprise-vVERSION
 ```
 
 2. Run the target package installer in upgrade mode.
@@ -768,8 +768,8 @@ Downgrade to a lower edition:
 
 ```bash
 cd /tmp
-tar xzf community-vVERSION.tar.gz
-cd community-vVERSION
+tar xzf dbaegis-community-vVERSION.tar.gz
+cd dbaegis-community-vVERSION
 sudo DBAEGIS_USER=dbaegis bash bin/install.sh --upgrade
 ```
 

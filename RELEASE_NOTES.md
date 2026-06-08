@@ -1,6 +1,6 @@
 # DBAegis Community 1.0.0 Release Notes
 
-Release commit: `def7450d595420234a9ca4b742dda84268cc5109`
+Release commit: `101143c14854b4e472256e34298ba46ea335cebe`
 
 ## What This Release Includes
 
@@ -12,7 +12,6 @@ Community includes:
 - Community runtime under `app/community/`.
 - Local logical backup and restore for PostgreSQL, MySQL, and MongoDB.
 - DBAegis-local backup storage.
-- DBAegis-local storage edit and write/delete test actions in the Storage page.
 - Backup history, restore jobs, basic schedules, and basic retention.
 - One local admin user, up to three active connections, and up to three schedules.
 - Installer, upgrade, rollback, and uninstall scripts.
@@ -45,8 +44,8 @@ Before broad use, validate the Community-supported paths:
 
 ## Release Assets
 
-- `community-v1.0.0.tar.gz`
-- `community-v1.0.0.manifest.json`
+- `dbaegis-community-v1.0.0.tar.gz`
+- `dbaegis-community-v1.0.0.manifest.json`
 - `SHA256SUMS`
 
 Use `sha256sum -c SHA256SUMS` before install.
