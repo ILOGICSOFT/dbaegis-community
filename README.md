@@ -1,6 +1,52 @@
 # DBAegis
 
-DBAegis is a database resilience platform with a web UI, FastAPI backend, backup history, restore jobs, storage destinations, and support for logical, physical, and disaster-recovery validation workflows.
+[![Release](https://img.shields.io/github/v/release/ILOGICSOFT/dbaegis-community)](https://github.com/ILOGICSOFT/dbaegis-community/releases/latest)
+[![License: AGPL-3.0](https://img.shields.io/badge/license-AGPL--3.0-blue.svg)](LICENSE)
+[![Website](https://img.shields.io/badge/website-dbaegis.com-24d6b0)](https://dbaegis.com/)
+
+**Backups are not enough. Prove your databases can recover.**
+
+DBAegis Community is an open-source, self-hosted database resilience platform for PostgreSQL, MySQL, and MongoDB. It provides one web interface for connections, scheduled logical backups, backup history, retention, and restore workflows.
+
+![DBAegis dashboard showing database connections, backup status, and recent activity](docs/assets/ui-screenshots/dashboard.png)
+
+## Why DBAegis Community
+
+- Replace scattered backup scripts with a visible operational workflow.
+- Track backup outcomes and artifacts from a central dashboard.
+- Run restores through a guided interface instead of an undocumented command history.
+- Keep backup and restore operations on infrastructure you control.
+- Start without a paid license and move to production editions when broader database, storage, access-control, and reporting requirements apply.
+
+Community Edition supports DBAegis-local logical backup and restore for PostgreSQL, MySQL, and MongoDB. See the [edition comparison](https://dbaegis.com/editions.html) and [support matrix](https://dbaegis.com/support-matrix.html) before planning a production deployment.
+
+## Quick Start
+
+DBAegis is designed for a dedicated Linux VM. Download the current release and run the installer as root or through `sudo`:
+
+```bash
+curl -LO https://github.com/ILOGICSOFT/dbaegis-community/releases/download/v1.0.0/dbaegis-community-v1.0.0.tar.gz
+tar -xzf dbaegis-community-v1.0.0.tar.gz
+cd dbaegis-community-v1.0.0
+sudo DBAEGIS_USER=dbaegis bash bin/install.sh --fresh
+```
+
+The installer reports the generated administrator credentials and access URL when setup completes. Review the [installation guide](docs/INSTALL_UPGRADE_UNINSTALL.md) for operating-system requirements, custom paths, upgrades, rollback, and uninstall procedures.
+
+## Learn More
+
+- [Download the latest Community release](https://github.com/ILOGICSOFT/dbaegis-community/releases/latest)
+- [Read the product handbook](docs/DBAEGIS_HANDBOOK.pdf)
+- [Review Community, Professional, and Enterprise editions](docs/PRODUCT_EDITIONS.md)
+- [Check backup and restore support](docs/BACKUP_RESTORE_SUPPORT.md)
+- [Visit dbaegis.com](https://dbaegis.com/)
+- [Request a production walkthrough](https://dbaegis.com/request-demo.html)
+
+Questions about deployment or a production evaluation can be sent to [info@ilogicsoft.com](mailto:info@ilogicsoft.com).
+
+## Technical Reference
+
+DBAegis uses a FastAPI backend, nginx-served web UI, backup history, restore jobs, storage destinations, and logical, physical, and disaster-recovery validation workflows according to edition.
 
 The current VM layout keeps DBAegis tool files under `/opt/dbaegis`. Test databases and throwaway database files should be kept outside the tool tree, under `/opt/testdatabases`.
 
