@@ -41,8 +41,11 @@ The installer reports the generated administrator credentials and access URL whe
 - [Check backup and restore support](docs/BACKUP_RESTORE_SUPPORT.md)
 - [Visit dbaegis.com](https://dbaegis.com/)
 - [Request a production walkthrough](https://dbaegis.com/request-demo.html)
+- [Review ILOGICSOFT 24x7 managed database support](https://ilogicsoft.com/managed-database-support.html)
 
-Questions about deployment or a production evaluation can be sent to [info@ilogicsoft.com](mailto:info@ilogicsoft.com).
+Questions about deployment, managed database support, or a production
+evaluation can be sent to
+[contact@ilogicsoft.com](mailto:contact@ilogicsoft.com).
 
 ## Technical Reference
 
